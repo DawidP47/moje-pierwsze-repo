@@ -1,5 +1,5 @@
 n = int(input("Podaj liczbę całkowitą nieujemną: "))
 a = 0
-while n < a:
+while a < n:
     print("Python")
-    n = n + 1
+    a = a + 1
